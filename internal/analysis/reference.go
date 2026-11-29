@@ -1,6 +1,6 @@
 package analysis
 
-import "github.com/sojupie/ui-motion/internal/motion"
+import "github.com/marmenlind/material-motion-lab/internal/motion"
 
 type Reference = motion.Reference
 

@@ -8,9 +8,9 @@ package web
 import "github.com/a-h/templ"
 import templruntime "github.com/a-h/templ/runtime"
 
-import "github.com/sojupie/tokens/forge/components/ui"
-import "github.com/sojupie/tokens/forge/site"
-import "github.com/sojupie/ui-motion/internal/motion"
+import "github.com/marmenlind/TokenCatalog/forge/components/ui"
+import "github.com/marmenlind/TokenCatalog/forge/site"
+import "github.com/marmenlind/material-motion-lab/internal/motion"
 
 func referenceOptions() []ui.Option {
 	result := []ui.Option{{Value: "none", Label: "None"}}

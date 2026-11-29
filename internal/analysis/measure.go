@@ -2,7 +2,7 @@ package analysis
 
 import (
 	"fmt"
-	"github.com/sojupie/ui-motion/internal/motion"
+	"github.com/marmenlind/material-motion-lab/internal/motion"
 	"math"
 )
 

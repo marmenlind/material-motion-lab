@@ -2,7 +2,7 @@ package web
 
 import (
 	"embed"
-	"github.com/sojupie/tokens/forge/site"
+	"github.com/marmenlind/TokenCatalog/forge/site"
 )
 
 //go:embed logo.svg logo-250x250.png logo-250x250.webp

@@ -8,8 +8,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/sojupie/tokens/forge/components"
-	"github.com/sojupie/ui-motion/internal/web"
+	"github.com/marmenlind/TokenCatalog/forge/components"
+	"github.com/marmenlind/material-motion-lab/internal/web"
 )
 
 func main() {

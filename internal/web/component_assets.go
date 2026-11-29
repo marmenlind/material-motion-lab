@@ -10,8 +10,8 @@ import (
 	"path"
 
 	"github.com/a-h/templ"
-	"github.com/sojupie/tokens/forge/components"
-	"github.com/sojupie/tokens/forge/components/ui"
+	"github.com/marmenlind/TokenCatalog/forge/components"
+	"github.com/marmenlind/TokenCatalog/forge/components/ui"
 )
 
 // ComponentManifest describes dependencies of the actual page, including templates

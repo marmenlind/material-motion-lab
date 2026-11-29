@@ -6,7 +6,7 @@ import (
 	"crypto/sha256"
 	"encoding/json"
 	"fmt"
-	"github.com/sojupie/ui-motion/internal/motion"
+	"github.com/marmenlind/material-motion-lab/internal/motion"
 	"mime"
 	"net/http"
 	"os"

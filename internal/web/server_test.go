@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
-	"github.com/sojupie/ui-motion/internal/analysis"
+	"github.com/marmenlind/material-motion-lab/internal/analysis"
 	"net/http/httptest"
 	"os"
 	"path/filepath"

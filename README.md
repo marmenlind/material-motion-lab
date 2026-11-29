@@ -34,7 +34,7 @@ uploaded.
 ## Build and run locally
 
 Requires Go 1.26+ and Node 22.12+, with a sibling checkout of
-[Token Catalog](https://github.com/sojupie/tokens) at `../tokens` for shared
+[Token Catalog](https://github.com/marmenlind/TokenCatalog) at `../tokens` for shared
 Forge components.
 
 ### Browser app only (no native OpenCV/FFmpeg required)
@@ -115,6 +115,6 @@ Optional `chart.window` (`[startMs, endMs]`), `chart.scale` (`[min, max]`), and
 
 - `make generate` — regenerate Go templ output after editing `internal/web/` templates.
 - `npm run material` — refresh imported Forge assets from `../tokens` (or pass a custom source and theme path to `scripts/import-material.mjs`).
-- Colors use the generated [Lindstruct theme](https://github.com/sojupie/lindstruct-brand), imported after Forge styles. `npm run material` refreshes its CSS and provenance from Tokens; without an explicit appearance, it follows the system light/dark preference.
+- Colors use the generated [Lindstruct theme](https://github.com/marmenlind/lindstruct-brand), imported after Forge styles. `npm run material` refreshes its CSS and provenance from Tokens; without an explicit appearance, it follows the system light/dark preference.
 - `make test` — run Go and browser tests.
 - `npm run lint` — run type-aware Oxlint and strict TypeScript checks (runs automatically before production builds).

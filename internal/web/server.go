@@ -8,7 +8,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/sojupie/ui-motion/internal/analysis"
+	"github.com/marmenlind/material-motion-lab/internal/analysis"
 	"io"
 	"net/http"
 	"os"

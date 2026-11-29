@@ -9,7 +9,7 @@ import { tmpdir } from "node:os";
 const [sourceArg, themeArg] = process.argv.slice(2);
 // Resolve the very module that compiles the page; never import assets from a
 // different checkout just because it was supplied on the command line.
-const module = JSON.parse(execFileSync("go", ["list", "-m", "-json", "github.com/sojupie/tokens"], {encoding:"utf8"}));
+const module = JSON.parse(execFileSync("go", ["list", "-m", "-json", "github.com/marmenlind/TokenCatalog"], {encoding:"utf8"}));
 const source = module.Dir;
 const brandTheme = await readFile(path.join(source, 'forge/material/brand/color-theme.css'));
 await writeFile('public/lindstruct-theme.css', brandTheme);
@@ -178,7 +178,7 @@ await writeFile(
   "public/token-source.json",
   JSON.stringify(
     {
-      repository: "https://github.com/sojupie/tokens",
+      repository: "https://github.com/marmenlind/TokenCatalog",
       revision: checkoutRevision(),
       componentManifest,
       outputs: Object.fromEntries(await Promise.all(["material.css",...copiedAssets.map(([,to])=>"material/"+to)].map(async file=>[file,crypto.createHash("sha256").update(await readFile(path.join("public",file))).digest("hex")]))),
