@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/sojupie/lindstruct-brand",
+  "revision": "7c85cdc467afadb3b80684463de688edca07582c",
+  "version": "0.1.0",
+  "files": {
+    "internal/web/logo.svg": "4d02d1877688360b625a00bb09def5365fb1c06fc982aafd38ad7a52b497bd8a",
+    "internal/web/logo-250x250.png": "03a0ad70a5ee61217894e277a54adb47ffc015aca5516eab79bc6e94a9f508f5",
+    "internal/web/logo-250x250.webp": "913b1aa10a7c5f7dc214f43ac6f2857a52dcfb69c12969f30ec4ed671f325377"
+  }
+}

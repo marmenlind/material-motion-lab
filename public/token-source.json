@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/sojupie/tokens",
-  "revision": "60ed97613c035f2403b63326e359def9539304b6",
+  "revision": "9aec7da71fd1b9583f8a33892f24179a6dabc6c9",
   "componentManifest": {
     "modules": [
       "common",
@@ -34,55 +34,55 @@
     ],
     "files": {
       "modules.json": "9da4d9102c59347433fadf398f14d89fa45caf84b355694c5eee6043cb46b425",
-      "static/bundles/button-group.css": "b2a1591e5be1033dfb9eff15fc3f34a1b63a6810deccd1954aafe9a6cab4e0cf",
-      "static/bundles/card.css": "930b4c81bea7cadebd7672b38a6edb2c7a47b902f1a9a38c9250ee162e28ce5a",
-      "static/bundles/checkbox.css": "771dcda55ce5c9f82147d9e9ad06130c627b0f783ce20612650e863a16276bc4",
-      "static/bundles/common.css": "8f307ac9ce7b08c25c3379deaa1967b0741d81b885c373b71a6cb59f0c2e2643",
-      "static/bundles/dialog.css": "a7aceddb3e0521a1117751f2b24c7775f2959e4adcc6ce3b154f3f08872f282b",
-      "static/bundles/list.css": "b114a04876f5fa725b6e7cdecba48560e640113d0437c3126ed9d7d317666bf1",
-      "static/bundles/loading.css": "e4a64fc490493705fa5b13ff900714f28fc7ff367b91cb4d9f176b209287959a",
-      "static/bundles/messages.css": "cb19344c8d8da103ff7a2899a87bbf17bda3be52f2d6d381bd0b66b1a2fc7e99",
-      "static/bundles/modules.json": "3fc611d86733d8ef508563e2fdcac0f2b4c9d5bcbffd9441c095121a1a064b43",
-      "static/bundles/navigation.css": "6e9f2dfc236a274f52155a64ddf93a0ef2f0c9800e14666aa6b4bbb559139262",
-      "static/bundles/progress.css": "4a92b390ba8610e2108b4226147e2b8b489601d33559f5f8b9b541d2f8f855db",
-      "static/bundles/toolbar.css": "fa661c30832f2161ca84020112ebb91d3ce882eac7f88ec23ac06a0edad6c1df",
-      "static/buttons.css": "2e8749fcf5abcda923712ca1a5b264f8b3e40ec5d98f539bc3f95a8115d51ade",
-      "static/buttons.js": "0931cc5b10a91aa375a285bec16f879af8e76ac5fe695b7ae5205816fcc1acc9",
-      "static/components.css": "bbafa2dbbdacff43675d420cf58145cdc178bd48381b5a9d59723a3fe8833150",
-      "static/dialogs.js": "c57cf556f70d5ccb5ae8c2eaf64009f28da410a27f1b70746e17d6e10de4ba2f",
-      "static/fields.js": "e475e7256111aac32359bf9782fc53bd3214021ca5102261c5de428fbb84679f",
-      "static/lists.js": "6abdd2384a1547d85482eb79f837f91c90f15bfd51cde50ee4afe4bc03ae86c1",
+      "static/bundles/button-group.css": "0daaf357422318ee4b81e9814e1a80ff8154efbe7373e8ed53e647dfc12e92d6",
+      "static/bundles/card.css": "e4779a1e203a4ead1d130e7979a89d30abc13c1adf4a94c428784115de8a5726",
+      "static/bundles/checkbox.css": "b1bccdeda60feec348a154d0b095e3fea3ef3d81de176b3efe6e764ddd2a6004",
+      "static/bundles/common.css": "36262992400a63ad600de51074a4919a821df8fcd9ca5246c5febaa43c468951",
+      "static/bundles/dialog.css": "e6539ff16de6eb81a0f5c5a5ad86b74668ea0d3e7b3fa999f4ceadc5a30d0850",
+      "static/bundles/list.css": "5087b497e654c99bee64e0a5a5fb740a03a31aec8676b0aa8257026c34ee9a50",
+      "static/bundles/loading.css": "f40f29462c1cad6f59c051899ddb9f55a4c56c39068d0db69915030f4b9fd596",
+      "static/bundles/messages.css": "72b216b42953f0eca0fbd7d587672fe799a5743c8585d97347eb73d03517a78a",
+      "static/bundles/modules.json": "181a9607d58fd788d4df8fc95b8c9ac357adba0be68c971baef4367ad4e9ea05",
+      "static/bundles/navigation.css": "8dae9b8a70c3ffc216aa54d77b0b7aabb93b37ae8b30222febc9ecdaa3724af3",
+      "static/bundles/progress.css": "d825c1bf55ee060ce61f406a126fdcd69fa2550a7d2799b3d1206e0787d9b1f3",
+      "static/bundles/toolbar.css": "5150b3595454551984d66716d4ba1fd21bd26798beb57cf34ea93f1d8a2e3759",
+      "static/buttons.css": "15fe6632ed1f83c933253e3fea678beddbe9ae5b1cb9a9cc0806808c56232c4f",
+      "static/buttons.js": "2b4d03c5b50ab6e77c0383faa3b2b3992809b73b7368052097ee12122db5eeb4",
+      "static/components.css": "b19129b1b29a35ef3990da513406c8dedff593a27e9b64cf4f0dca1dea95f9b1",
+      "static/dialogs.js": "9059ec1b218531f21e0aa79f834736b94374221aa986d50de1551ed453a8b49a",
+      "static/fields.js": "d64a21923e32f482e82cbd7774747917a1a179cee73008151f5ce1ed2b479f16",
+      "static/lists.js": "b2eb33d8a20250a393ae71f79ec771183f01a277d723bdcf0cf01f68d74afaea",
       "static/loading-shapes.json": "5c1526848b716b4bddbbd2e0b100309e3d42e28a09159313adcc9be2ee051267",
-      "static/loading.js": "bcfac4771af867dc9b885528a51704a18f25ee1316594cfaae8803ccfd1fa0f6",
-      "static/menus.js": "119e8ec5cf7dbaf8aabc740dc6581d8f6de5ee1260a3a6996116b2f3a2793fba",
-      "static/motion.cjs": "3fbb92d34687f4a6dcdaf237dc843d6f30aa444ee86abfd54ec864c9a7c82793",
-      "static/progress.js": "34a2bf82a457a131a931f38d1c80d436b1e448f783061e1c131710731d3f46ee",
-      "static/runtime/button-groups.js": "c6dc0d4a292a6967ad2fe06b3b62353051ee8f111bb7ecad6146cd8c80827a3e",
-      "static/runtime/chips.js": "ba543d7f84d3e42332714ed1795debe85e17faa26236fdcf4f853a70f0acf2d5",
-      "static/runtime/navigation.js": "1cbb08fed99c795b91f3d2f6cf0fff8d91adc244a6c66bc3f9c9bbe496db2b8c",
-      "static/runtime/snackbars.js": "faf3e715ae04ebc6169c03cd2b26add08c58cf1faec9ed291cfefa73256822c2",
-      "static/runtime/toolbars.js": "d67444811178fbd6a4c695d40d540c10bb6521ea33b2fd6a0a3fb31c0667682c",
-      "static/runtime/tooltips.js": "d685d7769354ebe35fda945b6198d33a89d73f6ee74664505bc4e513f06220f5",
-      "static/runtime/utils.js": "8edbccb1111a1a255da1a8db64a58fb4bd6c3307b0fb0c876722cf4ab510500a"
+      "static/loading.js": "8d5ef7d6213c275eafb448f653ffa03f55bcba3ff31d1190c66641890d682177",
+      "static/menus.js": "7151ecc79ec517e7ad4f374e63511861ca189b7537b51bbae2137f294bb0a1ee",
+      "static/motion.cjs": "3368c33cb0d659c30d8ae66c06d3b663a5a7efb5c4ed971345b8b93add924ec1",
+      "static/progress.js": "74dac2243d9549e0cf4619b83a71410af32e59c22f89536f250ff07b0d1ef1d4",
+      "static/runtime/button-groups.js": "ee3f0ab76f236a005eacc615e80270d0aa1eed54f68d9a036372fd8200723395",
+      "static/runtime/chips.js": "fa9b3bc69984c87cf87d23c37b0dbb0a85c0a44fa81fb13e5ba12d2a7491f99e",
+      "static/runtime/navigation.js": "2ad5049d79cad52666e9c1de4bee3625f33a8a0175d4b3365fb87db93b1a8d49",
+      "static/runtime/snackbars.js": "7b6de96087e9579f200038e3280d68c93a50a5ca5a860d6451b0851512fbed0c",
+      "static/runtime/toolbars.js": "d63bed8bfae1382b1b8dae2501a177fdff04f5a37b728293f25206170d9624be",
+      "static/runtime/tooltips.js": "8bbdafcc6420b2a82932d238b0f02e162e6266e44e84999e9e044beff24007dd",
+      "static/runtime/utils.js": "87796a617129fe3c5d5bbadc3aa33ab054cbae0976bf71e40ea723f14a13d5db"
     }
   },
   "outputs": {
-    "material.css": "dacc92ba2ff755c7c3fa1762cab282c79accac3e5e33f81bf8f4bbef1eb20f0c",
-    "material/utils.js": "8edbccb1111a1a255da1a8db64a58fb4bd6c3307b0fb0c876722cf4ab510500a",
-    "material/motion.js": "3fbb92d34687f4a6dcdaf237dc843d6f30aa444ee86abfd54ec864c9a7c82793",
-    "material/buttons.js": "0931cc5b10a91aa375a285bec16f879af8e76ac5fe695b7ae5205816fcc1acc9",
-    "material/chips.js": "ba543d7f84d3e42332714ed1795debe85e17faa26236fdcf4f853a70f0acf2d5",
-    "material/fields.js": "e475e7256111aac32359bf9782fc53bd3214021ca5102261c5de428fbb84679f",
-    "material/menus.js": "119e8ec5cf7dbaf8aabc740dc6581d8f6de5ee1260a3a6996116b2f3a2793fba",
-    "material/snackbars.js": "faf3e715ae04ebc6169c03cd2b26add08c58cf1faec9ed291cfefa73256822c2",
-    "material/tooltips.js": "d685d7769354ebe35fda945b6198d33a89d73f6ee74664505bc4e513f06220f5",
-    "material/navigation.js": "1cbb08fed99c795b91f3d2f6cf0fff8d91adc244a6c66bc3f9c9bbe496db2b8c",
-    "material/progress.js": "34a2bf82a457a131a931f38d1c80d436b1e448f783061e1c131710731d3f46ee",
-    "material/loading.js": "bcfac4771af867dc9b885528a51704a18f25ee1316594cfaae8803ccfd1fa0f6",
-    "material/toolbars.js": "d67444811178fbd6a4c695d40d540c10bb6521ea33b2fd6a0a3fb31c0667682c",
-    "material/button-groups.js": "c6dc0d4a292a6967ad2fe06b3b62353051ee8f111bb7ecad6146cd8c80827a3e",
-    "material/lists.js": "6abdd2384a1547d85482eb79f837f91c90f15bfd51cde50ee4afe4bc03ae86c1",
-    "material/dialogs.js": "c57cf556f70d5ccb5ae8c2eaf64009f28da410a27f1b70746e17d6e10de4ba2f",
+    "material.css": "2fd5581e941d16c5b516f2db66690befeba0c757a9f1d0d2d655c41b7da80d30",
+    "material/utils.js": "87796a617129fe3c5d5bbadc3aa33ab054cbae0976bf71e40ea723f14a13d5db",
+    "material/motion.js": "3368c33cb0d659c30d8ae66c06d3b663a5a7efb5c4ed971345b8b93add924ec1",
+    "material/buttons.js": "2b4d03c5b50ab6e77c0383faa3b2b3992809b73b7368052097ee12122db5eeb4",
+    "material/chips.js": "fa9b3bc69984c87cf87d23c37b0dbb0a85c0a44fa81fb13e5ba12d2a7491f99e",
+    "material/fields.js": "d64a21923e32f482e82cbd7774747917a1a179cee73008151f5ce1ed2b479f16",
+    "material/menus.js": "7151ecc79ec517e7ad4f374e63511861ca189b7537b51bbae2137f294bb0a1ee",
+    "material/snackbars.js": "7b6de96087e9579f200038e3280d68c93a50a5ca5a860d6451b0851512fbed0c",
+    "material/tooltips.js": "8bbdafcc6420b2a82932d238b0f02e162e6266e44e84999e9e044beff24007dd",
+    "material/navigation.js": "2ad5049d79cad52666e9c1de4bee3625f33a8a0175d4b3365fb87db93b1a8d49",
+    "material/progress.js": "74dac2243d9549e0cf4619b83a71410af32e59c22f89536f250ff07b0d1ef1d4",
+    "material/loading.js": "8d5ef7d6213c275eafb448f653ffa03f55bcba3ff31d1190c66641890d682177",
+    "material/toolbars.js": "d63bed8bfae1382b1b8dae2501a177fdff04f5a37b728293f25206170d9624be",
+    "material/button-groups.js": "ee3f0ab76f236a005eacc615e80270d0aa1eed54f68d9a036372fd8200723395",
+    "material/lists.js": "b2eb33d8a20250a393ae71f79ec771183f01a277d723bdcf0cf01f68d74afaea",
+    "material/dialogs.js": "9059ec1b218531f21e0aa79f834736b94374221aa986d50de1551ed453a8b49a",
     "material/loading-shapes.json": "5c1526848b716b4bddbbd2e0b100309e3d42e28a09159313adcc9be2ee051267"
   },
   "files": [
@@ -92,75 +92,75 @@
     },
     {
       "file": "forge/components/static/bundles/button-group.css",
-      "sha256": "b2a1591e5be1033dfb9eff15fc3f34a1b63a6810deccd1954aafe9a6cab4e0cf"
+      "sha256": "0daaf357422318ee4b81e9814e1a80ff8154efbe7373e8ed53e647dfc12e92d6"
     },
     {
       "file": "forge/components/static/bundles/card.css",
-      "sha256": "930b4c81bea7cadebd7672b38a6edb2c7a47b902f1a9a38c9250ee162e28ce5a"
+      "sha256": "e4779a1e203a4ead1d130e7979a89d30abc13c1adf4a94c428784115de8a5726"
     },
     {
       "file": "forge/components/static/bundles/checkbox.css",
-      "sha256": "771dcda55ce5c9f82147d9e9ad06130c627b0f783ce20612650e863a16276bc4"
+      "sha256": "b1bccdeda60feec348a154d0b095e3fea3ef3d81de176b3efe6e764ddd2a6004"
     },
     {
       "file": "forge/components/static/bundles/common.css",
-      "sha256": "8f307ac9ce7b08c25c3379deaa1967b0741d81b885c373b71a6cb59f0c2e2643"
+      "sha256": "36262992400a63ad600de51074a4919a821df8fcd9ca5246c5febaa43c468951"
     },
     {
       "file": "forge/components/static/bundles/dialog.css",
-      "sha256": "a7aceddb3e0521a1117751f2b24c7775f2959e4adcc6ce3b154f3f08872f282b"
+      "sha256": "e6539ff16de6eb81a0f5c5a5ad86b74668ea0d3e7b3fa999f4ceadc5a30d0850"
     },
     {
       "file": "forge/components/static/bundles/list.css",
-      "sha256": "b114a04876f5fa725b6e7cdecba48560e640113d0437c3126ed9d7d317666bf1"
+      "sha256": "5087b497e654c99bee64e0a5a5fb740a03a31aec8676b0aa8257026c34ee9a50"
     },
     {
       "file": "forge/components/static/bundles/loading.css",
-      "sha256": "e4a64fc490493705fa5b13ff900714f28fc7ff367b91cb4d9f176b209287959a"
+      "sha256": "f40f29462c1cad6f59c051899ddb9f55a4c56c39068d0db69915030f4b9fd596"
     },
     {
       "file": "forge/components/static/bundles/messages.css",
-      "sha256": "cb19344c8d8da103ff7a2899a87bbf17bda3be52f2d6d381bd0b66b1a2fc7e99"
+      "sha256": "72b216b42953f0eca0fbd7d587672fe799a5743c8585d97347eb73d03517a78a"
     },
     {
       "file": "forge/components/static/bundles/modules.json",
-      "sha256": "3fc611d86733d8ef508563e2fdcac0f2b4c9d5bcbffd9441c095121a1a064b43"
+      "sha256": "181a9607d58fd788d4df8fc95b8c9ac357adba0be68c971baef4367ad4e9ea05"
     },
     {
       "file": "forge/components/static/bundles/navigation.css",
-      "sha256": "6e9f2dfc236a274f52155a64ddf93a0ef2f0c9800e14666aa6b4bbb559139262"
+      "sha256": "8dae9b8a70c3ffc216aa54d77b0b7aabb93b37ae8b30222febc9ecdaa3724af3"
     },
     {
       "file": "forge/components/static/bundles/progress.css",
-      "sha256": "4a92b390ba8610e2108b4226147e2b8b489601d33559f5f8b9b541d2f8f855db"
+      "sha256": "d825c1bf55ee060ce61f406a126fdcd69fa2550a7d2799b3d1206e0787d9b1f3"
     },
     {
       "file": "forge/components/static/bundles/toolbar.css",
-      "sha256": "fa661c30832f2161ca84020112ebb91d3ce882eac7f88ec23ac06a0edad6c1df"
+      "sha256": "5150b3595454551984d66716d4ba1fd21bd26798beb57cf34ea93f1d8a2e3759"
     },
     {
       "file": "forge/components/static/buttons.css",
-      "sha256": "2e8749fcf5abcda923712ca1a5b264f8b3e40ec5d98f539bc3f95a8115d51ade"
+      "sha256": "15fe6632ed1f83c933253e3fea678beddbe9ae5b1cb9a9cc0806808c56232c4f"
     },
     {
       "file": "forge/components/static/buttons.js",
-      "sha256": "0931cc5b10a91aa375a285bec16f879af8e76ac5fe695b7ae5205816fcc1acc9"
+      "sha256": "2b4d03c5b50ab6e77c0383faa3b2b3992809b73b7368052097ee12122db5eeb4"
     },
     {
       "file": "forge/components/static/components.css",
-      "sha256": "bbafa2dbbdacff43675d420cf58145cdc178bd48381b5a9d59723a3fe8833150"
+      "sha256": "b19129b1b29a35ef3990da513406c8dedff593a27e9b64cf4f0dca1dea95f9b1"
     },
     {
       "file": "forge/components/static/dialogs.js",
-      "sha256": "c57cf556f70d5ccb5ae8c2eaf64009f28da410a27f1b70746e17d6e10de4ba2f"
+      "sha256": "9059ec1b218531f21e0aa79f834736b94374221aa986d50de1551ed453a8b49a"
     },
     {
       "file": "forge/components/static/fields.js",
-      "sha256": "e475e7256111aac32359bf9782fc53bd3214021ca5102261c5de428fbb84679f"
+      "sha256": "d64a21923e32f482e82cbd7774747917a1a179cee73008151f5ce1ed2b479f16"
     },
     {
       "file": "forge/components/static/lists.js",
-      "sha256": "6abdd2384a1547d85482eb79f837f91c90f15bfd51cde50ee4afe4bc03ae86c1"
+      "sha256": "b2eb33d8a20250a393ae71f79ec771183f01a277d723bdcf0cf01f68d74afaea"
     },
     {
       "file": "forge/components/static/loading-shapes.json",
@@ -168,47 +168,47 @@
     },
     {
       "file": "forge/components/static/loading.js",
-      "sha256": "bcfac4771af867dc9b885528a51704a18f25ee1316594cfaae8803ccfd1fa0f6"
+      "sha256": "8d5ef7d6213c275eafb448f653ffa03f55bcba3ff31d1190c66641890d682177"
     },
     {
       "file": "forge/components/static/menus.js",
-      "sha256": "119e8ec5cf7dbaf8aabc740dc6581d8f6de5ee1260a3a6996116b2f3a2793fba"
+      "sha256": "7151ecc79ec517e7ad4f374e63511861ca189b7537b51bbae2137f294bb0a1ee"
     },
     {
       "file": "forge/components/static/motion.cjs",
-      "sha256": "3fbb92d34687f4a6dcdaf237dc843d6f30aa444ee86abfd54ec864c9a7c82793"
+      "sha256": "3368c33cb0d659c30d8ae66c06d3b663a5a7efb5c4ed971345b8b93add924ec1"
     },
     {
       "file": "forge/components/static/progress.js",
-      "sha256": "34a2bf82a457a131a931f38d1c80d436b1e448f783061e1c131710731d3f46ee"
+      "sha256": "74dac2243d9549e0cf4619b83a71410af32e59c22f89536f250ff07b0d1ef1d4"
     },
     {
       "file": "forge/components/static/runtime/button-groups.js",
-      "sha256": "c6dc0d4a292a6967ad2fe06b3b62353051ee8f111bb7ecad6146cd8c80827a3e"
+      "sha256": "ee3f0ab76f236a005eacc615e80270d0aa1eed54f68d9a036372fd8200723395"
     },
     {
       "file": "forge/components/static/runtime/chips.js",
-      "sha256": "ba543d7f84d3e42332714ed1795debe85e17faa26236fdcf4f853a70f0acf2d5"
+      "sha256": "fa9b3bc69984c87cf87d23c37b0dbb0a85c0a44fa81fb13e5ba12d2a7491f99e"
     },
     {
       "file": "forge/components/static/runtime/navigation.js",
-      "sha256": "1cbb08fed99c795b91f3d2f6cf0fff8d91adc244a6c66bc3f9c9bbe496db2b8c"
+      "sha256": "2ad5049d79cad52666e9c1de4bee3625f33a8a0175d4b3365fb87db93b1a8d49"
     },
     {
       "file": "forge/components/static/runtime/snackbars.js",
-      "sha256": "faf3e715ae04ebc6169c03cd2b26add08c58cf1faec9ed291cfefa73256822c2"
+      "sha256": "7b6de96087e9579f200038e3280d68c93a50a5ca5a860d6451b0851512fbed0c"
     },
     {
       "file": "forge/components/static/runtime/toolbars.js",
-      "sha256": "d67444811178fbd6a4c695d40d540c10bb6521ea33b2fd6a0a3fb31c0667682c"
+      "sha256": "d63bed8bfae1382b1b8dae2501a177fdff04f5a37b728293f25206170d9624be"
     },
     {
       "file": "forge/components/static/runtime/tooltips.js",
-      "sha256": "d685d7769354ebe35fda945b6198d33a89d73f6ee74664505bc4e513f06220f5"
+      "sha256": "8bbdafcc6420b2a82932d238b0f02e162e6266e44e84999e9e044beff24007dd"
     },
     {
       "file": "forge/components/static/runtime/utils.js",
-      "sha256": "8edbccb1111a1a255da1a8db64a58fb4bd6c3307b0fb0c876722cf4ab510500a"
+      "sha256": "87796a617129fe3c5d5bbadc3aa33ab054cbae0976bf71e40ea723f14a13d5db"
     },
     {
       "file": "forge/site/site.css",

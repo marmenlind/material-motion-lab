@@ -11,6 +11,13 @@ const [sourceArg, themeArg] = process.argv.slice(2);
 // different checkout just because it was supplied on the command line.
 const module = JSON.parse(execFileSync("go", ["list", "-m", "-json", "github.com/sojupie/tokens"], {encoding:"utf8"}));
 const source = module.Dir;
+const brandTheme = await readFile(path.join(source, 'forge/material/brand/color-theme.css'));
+await writeFile('public/lindstruct-theme.css', brandTheme);
+const brandSource = JSON.parse(await readFile(path.join(source, 'forge/material/brand/source.json'), 'utf8'));
+await writeFile('public/lindstruct-theme.source.json', JSON.stringify({
+  repository: brandSource.repository, revision: brandSource.revision, version: brandSource.version,
+  files: { 'public/lindstruct-theme.css': crypto.createHash('sha256').update(brandTheme).digest('hex') },
+}, null, 2) + '\n');
 if (sourceArg && path.resolve(sourceArg) !== path.resolve(source))
   throw Error("Asset source must match the Tokens module used to compile the page: " + source);
 const publicationTokens = "published-review/assets/dtcg/light-default/tokens.css";
