@@ -31,6 +31,9 @@ func TestStaticExportHasNoProjectStoreOrAbsoluteToolAssets(t *testing.T) {
 			t.Fatal("absolute tool asset", bad)
 		}
 	}
+	if !strings.Contains(string(body), `data-drawer-overlay`) {
+		t.Fatal("Motion Lab's section drawer must remain an overlay at every desktop width")
+	}
 	if !strings.Contains(string(body), `src="./assets/main.js?v=`) {
 		t.Fatal("missing versioned relative entry")
 	}

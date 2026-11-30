@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/marmenlind/TokenCatalog",
-  "revision": "9aec7da71fd1b9583f8a33892f24179a6dabc6c9",
+  "revision": "a2e0a6248761204e75b15a670402c0161b44459c",
   "componentManifest": {
     "modules": [
       "common",
@@ -216,7 +216,7 @@
     },
     {
       "file": "forge/site/site.js",
-      "sha256": "2981ba2fa226402ef5856cf635946c1d2e9bd68074d77de2f72b4675d8e42004"
+      "sha256": "7abffbad35f12b26aed2f64fb02afd332731d24b83784d0b45df526de80ead05"
     }
   ],
   "tokenCount": 2728

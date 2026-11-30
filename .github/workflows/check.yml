@@ -1,0 +1,48 @@
+name: Check Material Motion Lab
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: material-motion-lab
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: material-motion-lab
+      - uses: actions/checkout@v4
+        with:
+          repository: marmenlind/TokenCatalog
+          path: tokens
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: material-motion-lab/go.mod
+          cache-dependency-path: material-motion-lab/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: material-motion-lab/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - name: Go static tests and bundle
+        env:
+          CGO_ENABLED: '0'
+        run: |
+          go test -tags staticweb ./internal/motion ./internal/web ./cmd/web-static
+          go run -tags staticweb ./cmd/web-static --out dist
+          node scripts/startup-assets.mjs
+          node scripts/offline-assets.mjs
+          node scripts/compress-assets.mjs

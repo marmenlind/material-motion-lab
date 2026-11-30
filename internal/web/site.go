@@ -11,6 +11,7 @@ var logoFiles embed.FS
 func toolSiteConfig() site.Config {
 	config := site.Default()
 	config.Workspace = true
+	config.OverlayDrawer = true
 	config.ActiveTool = site.MotionLabURL
 	return config
 }
