@@ -1,3 +1,5 @@
+//go:build !staticweb
+
 package web
 
 import (

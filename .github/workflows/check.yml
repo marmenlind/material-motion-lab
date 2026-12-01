@@ -36,7 +36,6 @@ jobs:
           cache-dependency-path: material-motion-lab/package-lock.json
       - run: npm ci
       - run: npm run build
-      - run: npm test
       - name: Go static tests and bundle
         env:
           CGO_ENABLED: '0'
@@ -46,3 +45,4 @@ jobs:
           node scripts/startup-assets.mjs
           node scripts/offline-assets.mjs
           node scripts/compress-assets.mjs
+      - run: npm test
